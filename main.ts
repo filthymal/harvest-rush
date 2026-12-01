@@ -1,16 +1,18 @@
 // HARVEST RUSH: 7-Day Bounty — entry program for make.fun's "Make the
 // best gardening game" bounty (Node 22, standard library only).
 //
-// The game lives in game/ as one self-contained static file: a condensed
-// cozy farming arcade game. Seven days of sixty seconds each; crops ripen
-// in 8-18 seconds, harvest combos multiply gold up to x10, a shipping bin,
+// The game lives in game/ as a static Phaser 4 build: a condensed cozy
+// farming arcade game. Seven days of sixty seconds each; crops ripen in
+// 8-18 seconds, harvest combos multiply gold up to x10, a shipping bin,
 // a treasure-digging dog, daily market deals and an upgrade shop stand
-// between the farmer and the 15,000g bounty. All art is procedural canvas
-// drawing and all sound is synthesized Web Audio. This program copies
-// game/ and screenshots/ to /output and writes the dossier the judge
-// reads, with the vendored make.fun library — the kit's hand-in shape,
-// with the entry summary below printed first so a local run shows what
-// will be judged.
+// between the farmer and the 15,000g bounty. The simulation is a plain
+// rules module (game/src/rules.js) with one Phaser scene per screen
+// drawing it; all art is baked procedurally from Phaser Graphics and all
+// sound is synthesized Web Audio — the only library file is the vendored
+// phaser.min.js. This program copies game/ and screenshots/ to /output
+// and writes the dossier the judge reads, with the vendored make.fun
+// library — the kit's hand-in shape, with the entry summary below
+// printed first so a local run shows what will be judged.
 //
 // Serve the game locally with `node serve.ts`, then open
 // http://localhost:8080. Outside the grader, MAKEFUN_OUTPUT_DIR stands in
